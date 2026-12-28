@@ -1,14 +1,16 @@
 <p align="center"><img src="https://raw.githubusercontent.com/Script-Frame/.github/main/profile/assets/sframe.png" width="74" alt="SFrame"></p>
 <h1 align="center">SFrame</h1>
 <p align="center"><strong>A video editor for AI agents.</strong></p>
-<p align="center">AI agents can turn a script into an editable video using SFrame’s CLI or MCP tools.<br>They arrange clips, sync narration and captions, and render the final cut. You can step in at any time.</p>
+<p align="center">AI agents can turn a script into an editable video with SFrame’s CLI or MCP tools.<br>Watch each agent work on the timeline, then take over to fine-tune the cut.</p>
 <p align="center"><a href="https://github.com/Script-Frame/sframe-plugin-system-skills/tree/main/plugins/sframe-edit">Editor MCP</a> &nbsp; · &nbsp; <a href="https://github.com/Script-Frame/sframe-plugin-system-skills/tree/main/plugins/sframe-cli">CLI</a> &nbsp; · &nbsp; <a href="#sdks">SDKs</a> &nbsp; · &nbsp; <a href="#plugins">Plugins</a></p>
 
 <p align="center">
-  <a href="https://raw.githubusercontent.com/Script-Frame/.github/main/profile/assets/editor.png"><img src="https://raw.githubusercontent.com/Script-Frame/.github/main/profile/assets/editor-actions.webp" width="100%" alt="SFrame Desktop with an illustrated AI pointer adding a shot from the Library, moving it to a new track, trimming the clip and reviewing the cut."></a>
+  <a href="https://raw.githubusercontent.com/Script-Frame/.github/main/profile/assets/editor.png"><img src="https://raw.githubusercontent.com/Script-Frame/.github/main/profile/assets/editor-actions.webp" width="100%" alt="Illustrated SFrame demo with three cursors. Codex adds a shot, Claude Code moves it to a new track, and Antigravity trims it. You scrub the timeline to review the cut."></a>
 </p>
 
-## Edit with your agent
+## Edit with AI agents
+
+**Follow each cursor.** When several agents edit the same project through MCP, you can tell them apart by the logo and color of each cursor. Customize the cursors in **Settings → MCP → Cursor**.
 
 **In the editor.** Mark a region in Preview and copy the request to your agent. With edit access through MCP, the agent can inspect the frame, adjust the timeline and capture the result. You can undo the edit in SFrame.
 
