@@ -5,7 +5,7 @@
 <p align="center"><a href="https://github.com/Script-Frame/sframe-plugin-system-skills/tree/main/plugins/sframe-edit">Editor MCP</a> &nbsp; · &nbsp; <a href="https://github.com/Script-Frame/sframe-plugin-system-skills/tree/main/plugins/sframe-cli">CLI</a> &nbsp; · &nbsp; <a href="#sdks">SDKs</a> &nbsp; · &nbsp; <a href="#plugins">Plugins</a></p>
 
 <p align="center">
-  <a href="https://raw.githubusercontent.com/Script-Frame/.github/main/profile/assets/editor.png"><img src="https://raw.githubusercontent.com/Script-Frame/.github/main/profile/assets/editor-actions.webp" width="100%" alt="Illustrated SFrame demo with three cursors. Codex adds a shot, Claude Code moves it to a new track, and Antigravity trims it. You scrub the timeline to review the cut."></a>
+  <a href="https://raw.githubusercontent.com/Script-Frame/.github/main/profile/assets/editor.png"><img src="https://raw.githubusercontent.com/Script-Frame/.github/e77ec46130bfc068b5821fbef1231a42db1caff3/profile/assets/editor-actions.webp" width="100%" alt="Illustrated SFrame demo with three cursors. Codex adds a shot, Claude Code moves it to a new track, and Antigravity trims it. You scrub the timeline to review the cut."></a>
 </p>
 
 ## Edit with AI agents
